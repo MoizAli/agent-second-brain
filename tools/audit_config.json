@@ -1,0 +1,9 @@
+{
+  "index_cap": 500,
+  "index_warn": 1000,
+  "active_file_cap": 1500,
+  "feeds": [
+    {"path": "_index.md", "max_age_days": 2, "points": 8, "label": "sync writing the index"}
+  ],
+  "duplicate_pairs": []
+}
