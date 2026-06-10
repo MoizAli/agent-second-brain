@@ -61,9 +61,25 @@ between what you SAID you work on and what your disk says is usually the
 most useful output. Delete `projects/example.md` once you've seen what a
 good project file looks like.
 
-**Days 2-6:** just use it. Bring real questions, log real decisions in
-`decisions/log.md`, let the agent read `_index.md` first in every session.
-The brain earns trust by being consulted, not by being built.
+**Days 2-6: work out of it.** Open your agent harness in the brain folder
+(`CLAUDE.md` tells the agent to read `_index.md` first, so you just talk).
+The daily loop is: ask before, capture after. Some real prompts:
+
+- Start of day: *"What's open on my plate? Check action items and the
+  newest status block."*
+- Before a meeting: *"I'm meeting Jane in 20 minutes. Prep me: who is she,
+  what did we last discuss, what's unresolved?"*
+- After a meeting: *"Notes from the Jane call: [paste]. Update her contact
+  entry, log the decision, add the action items."*
+- When you decide something: *"We're going with vendor B because of the API.
+  Log that with the reasoning."*
+- When you finish any work session: *"Update the brain with what we did."*
+
+Around day 4, run the test that matters: ask it something you've already
+told it (*"what did I decide about the vendor and why?"*). If the answer
+comes back with the reasoning intact, the loop is working; you stop being
+the only copy of your own context. The brain earns trust by being
+consulted, not by being built.
 
 **Day 7:** run the **brain-audit** skill. First score lands somewhere
 imperfect; that's the point. Fix the one gap it names. Then schedule the
