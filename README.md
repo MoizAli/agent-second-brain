@@ -44,17 +44,33 @@ other with nothing to reconcile them. This kit ships the anti-rot machinery.
     └── brain_graph.py         ← interactive knowledge graph (D3, one HTML file)
 ```
 
-## Quick start
+## Requirements
 
-1. Clone, open in your agent harness.
-2. Fill `preferences/profile.md` and `CLAUDE.md`'s owner context (or have
-   the agent interview you).
-3. Work out of it for a week. Let the agent read `_index.md` first, always.
-4. `git init && git add -A && git commit -m baseline`
-5. Register your feeds in `connections.md` + `tools/audit_config.json`.
-6. Weekly: run the brain-audit ritual (`.claude/skills/brain-audit`).
-   Fix one gap per week. Watch the score climb.
-7. Any time: `python3 tools/brain_graph.py` and open `brain-graph.html`.
+Python 3.10+ and git. Nothing else: the tools are stdlib-only, no pip
+installs, no database, no cloud account.
+
+## Your first week
+
+**Day 1 (15 min):** clone, open in your agent harness (Claude Code, Cowork,
+Codex), and run the **onboard** skill (`.claude/skills/onboard`). It
+interviews you with 7 questions and fills the template with your real
+context, then takes the baseline git commit. Optionally follow with the
+**discover** skill: it scans the folders you name (read-only, consent-first)
+and proposes projects and connections from filesystem evidence; the gap
+between what you SAID you work on and what your disk says is usually the
+most useful output. Delete `projects/example.md` once you've seen what a
+good project file looks like.
+
+**Days 2-6:** just use it. Bring real questions, log real decisions in
+`decisions/log.md`, let the agent read `_index.md` first in every session.
+The brain earns trust by being consulted, not by being built.
+
+**Day 7:** run the **brain-audit** skill. First score lands somewhere
+imperfect; that's the point. Fix the one gap it names. Then schedule the
+ritual (next section) and let the loop take over: one gap per week.
+
+**Any time:** `python3 tools/brain_graph.py` and open `brain-graph.html`
+to see what your brain actually knows.
 
 ## Cadence: scheduling the loop
 

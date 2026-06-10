@@ -77,7 +77,8 @@ def main():
         if n < args.keep_min or bdate >= cutoff:
             keep.add(b[0])
 
-    to_move = [b for b in blocks if b[0] not in keep]
+    # undated blocks are instructional/structural - never move them
+    to_move = [b for b in blocks if b[0] not in keep and b[1] is not None]
     if not to_move:
         print(f"decay: nothing to move. blocks={len(blocks)} lines={len(lines)}")
         return
